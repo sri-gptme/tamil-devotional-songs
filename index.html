@@ -37,7 +37,7 @@ article img{display:block;margin:0 auto 10px;width:100%;max-width:220px;height:a
   <button id="plus" aria-label="எழுத்தைப் பெரிதாக்கு">அ+</button>
 </div>
 <div id="songs"></div>
-<p><small>படங்கள்: ராஜா ரவி வர்மா / ரவி வர்மா அச்சகம், விக்கிமீடியா காமன்ஸ் வழியாக.</small></p>
+<p><small>படங்கள்: ராஜா ரவி வர்மா, ரவி வர்மா அச்சகம் மற்றும் பிறர்; விக்கிமீடியா காமன்ஸ் வழியாக.</small></p>
 </main>
 <script>
 // புதிய பாடல் சேர்க்க: { t:"தலைப்பு", m:"பொருள்", s:"நூல் / ஆசிரியர்", l:`வரிகள்` }
@@ -144,7 +144,7 @@ const week = [
 புந்தியில் வைத்தடி போற்றுகின் றேனே`}]}
 ];
 
-const pics = {"vin": ["Ganapati1.jpg", "விநாயகர்"], "sur": ["Surya Narayana.jpg", "சூரியன்"], "siv": ["Shiva Parvati Ganesha.jpg", "சிவபெருமான்"], "mur": ["Murugan by Raja Ravi Varma.jpg", "முருகன்"], "vis": ["Vishnu 0.jpg", "விஷ்ணு"], "ram": ["Ramapanchayan, Ravi Varma Press.jpg", "ஸ்ரீ ராமர்"], "dev": ["Mahishasura-mardini.jpg", "அம்மன்"], "sar": ["Saraswati by Raja Ravi Varma.jpg", "சரஸ்வதி"], "han": ["Hanuman fetches the herb-bearing mountain, in a print from the Ravi Varma Press, 1910's.jpg", "ஆஞ்சநேயர்"]};
+const pics = {"vin": ["Private collection-Ganesha-seated-WUS00977-Verbessert-RR.jpg", "விநாயகர்"], "sur": ["Surya Narayana.jpg", "சூரியன்"], "siv": ["Shiva Parvati Ganesha.jpg", "சிவபெருமான்"], "mur": ["Murugan by Raja Ravi Varma.jpg", "முருகன்"], "vis": ["Vishnu 0.jpg", "விஷ்ணு"], "ram": ["Ramapanchayan, Ravi Varma Press.jpg", "ஸ்ரீ ராமர்"], "dev": ["Mahishasura-mardini.jpg", "அம்மன்"], "sar": ["Saraswati by Raja Ravi Varma.jpg", "சரஸ்வதி"], "han": ["Hanuman fetches the herb-bearing mountain, in a print from the Ravi Varma Press, 1910's.jpg", "ஆஞ்சநேயர்"]};
 const pic = k => k ? `<img loading="lazy" alt="${pics[k][1]}" src="https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(pics[k][0])}?width=330" onerror="this.remove()">` : "";
 const $ = id => document.getElementById(id);
 let size = 1;
